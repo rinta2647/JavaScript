@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>For Loop</title>
+</head>
+<body>
+	<h1>For Loop</h1>
+	<script type="text/javascript">
+		var i;
+		for(i=0;i<10;i++)
+		{
+			document.write("Welcome to Mashup","<br>");
+		}
+	</script>
+
+	<p id="for"></p>
+	<script type="text/javascript">
+		var text= "";
+		var i;
+		for(i=0;i<5;i++){
+			text+= "There are "+i+ " members in class" +"<br>";
+		}
+		document.getElementById("for").innerHTML=text;
+	</script>
+
+	<h2>For loop in Array</h2>
+	<h4>Initialization inside the for loop</h4>
+	<p id="farray"></p>
+	<script type="text/javascript">
+		var members=["Abhishek","Akshai","Alby","Bettina","Dharshini"];
+		var i,len,text;
+
+		for(i=0,len=members.length,text="";i<len;i++)
+		{
+			text+=members[i]+ "<br>";
+		}
+
+		document.getElementById("farray").innerHTML=text;
+	</script>
+
+	<h4>Initialization outside the for loop</h4>
+	<p id="foarray"></p>
+	<script type="text/javascript">
+		var members=["Abhishek","Akshai","Alby","Bettina","Dharshini"];
+		var i,len,text;
+		i=1;
+		len=members.length;
+		text="";
+
+		for(;i<len;i++)
+		{
+			text+=members[i]+ "<br>";
+		}
+
+		document.getElementById("foarray").innerHTML=text;
+	</script>
+
+	<h4>Increment outside the for loop</h4>
+	<p id="forarray"></p>
+	
+</body>
+</html>

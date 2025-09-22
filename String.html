@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>String.js</title>
+</head>
+<body>
+<script type="text/javascript">
+
+var a = 5;
+var b = 10;
+document.write('The sum of ' + a + ' and' + b + ' is ' + (a + b)+'.');
+
+document.write(` The sum of ${a} and ${b} is .`);
+document.write(`${a+b}`);
+	
+</script>
+
+
+<h2>JavaScript Statements</h2>
+
+<p>
+The best place to break a code line is after an operator or a comma.
+</p>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML =
+"Hello MashupStack!";
+</script>
+
+<p>
+You can break a code line within a text string with a backslash.
+</p>
+
+<p id="demo1"></p>
+
+<script>
+document.getElementById("demo1").innerHTML = "Mashup \
+Stack!";
+</script>
+
+<p>The safest way to break a code line in a string is using string addition.</p>
+
+<p id="demo2"></p>
+
+<script>
+document.getElementById("demo2").innerHTML = "Mashup " +
+"Stack!";
+</script>
+
+<h2>JavaScript Statements</h2>
+
+<p id="demo3">You cannot break a code line with a \ backslash.</p>
+
+<script>
+document.getElementById("demo3").innerHTML = \
+"Mashup Stack.";
+</script>
+
+
+<p id="demo4"></p>
+
+<script>
+var x = "Mashupstack";        // x is a string
+var y = new String("Mashupstack");  // y is an object
+var z=new String("Mashupstack");
+
+document.getElementById("demo4").innerHTML =
+typeof x + "<br>" + typeof y;
+document.write(x==y );
+document.write(x===y);
+document.write(y==z);
+</script>
+
+
+
+</body>
+</html>

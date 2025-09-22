@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Hoisting</title>
+</head>
+<body>
+	<h1>Hoisting Examples</h1>
+	<p id="one"></p>
+	<script type="text/javascript">
+		x=10;
+		element=document.getElementById("one");
+		element.innerHTML= x;
+
+		var x;
+	</script>
+
+	<p id="two"></p>
+	<script type="text/javascript">
+		var z;
+		z=10;
+		el=document.getElementById("two");
+		el.innerHTML= z;
+	</script>
+
+	<p id="three"></p>
+	<script type="text/javascript">
+		ele=document.getElementById("three");
+		ele.innerHTML= y;
+		var y;
+		y=10;
+	</script>
+
+
+	<p id="demo"></p>
+
+	<script>
+	var a = 5; 
+	var b = 7; 
+
+	elem = document.getElementById("demo");
+	elem.innerHTML = a + " " + b;       
+	</script>
+
+	<p id="demo1"></p>
+
+	<script>
+	var c = 5;  
+	elem = document.getElementById("demo1");      
+	elem.innerHTML = "x is " + c + " and y is " + d; 
+
+	var d = 7;  
+	</script>
+
+	<p id="demo2"></p>
+
+	<script>
+	var e = 5; 
+	var f;   
+	elem = document.getElementById("demo2"); 
+	elem.innerHTML = e + " " + f; 
+	      
+	f = 7;  
+
+</script>
+</body>
+</html>

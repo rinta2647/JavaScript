@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+</head>
+<body>
+
+</body>
+</html>
+
+ <!DOCTYPE html>
+<html>
+<head>
+  <meta>
+  <title>MQ-1 Calculator</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 600px;
+    }
+
+    .calculator {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .calculator-header {
+      background-color: grey;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 20px;
+    }
+
+    .calculator-body {
+      background-color: lightgrey;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    #result {
+      background-color: #fff;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      margin-bottom: 10px;
+      color:grey;
+    }
+
+    input, select, button {
+      padding: 10px;
+      font-size: 16px;
+      width: 100%;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      background-color: grey;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: darkgrey;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+    <div class="calculator-header">Calculator</div>
+    <div class="calculator-body">
+      <div id="result">Result : </div>
+
+      <div class="row">
+        <input type="number" id="num1" placeholder="First number" required>
+      </div>
+
+      <div class="row">
+        <input type="number" id="num2" placeholder="Second number" required>
+      </div>
+
+      <div class="row">
+        <select id="operator">
+          <option value="add">+</option>
+          <option value="subtract">-</option>
+          <option value="multiply">*</option>
+          <option value="divide">/</option>
+        </select>
+        <button onclick="calc()">=</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function add(a, b) {
+      return a + b;
+    }
+
+    function subtract(a, b) {
+      return a - b;
+    }
+
+    function multiply(a, b) {
+      return a * b;
+    }
+
+    function divide(a, b) {
+      return a / b;
+    }
+
+    function printFeatures(value) {
+      document.getElementById("result").innerText = "Result : " + value;
+    }
+
+    function calc() {
+      var num1 = parseFloat(document.getElementById("num1").value);
+      var num2 = parseFloat(document.getElementById("num2").value);
+      var operator = document.getElementById("operator").value;
+
+      let result;
+
+      switch(operator) {
+        case "add":
+          result = add(num1, num2);
+          break;
+        case "subtract":
+          result = subtract(num1, num2);
+          break;
+        case "multiply":
+          result = multiply(num1, num2);
+          break;
+        case "divide":
+          result = divide(num1, num2);
+          break;
+        default:
+          result = "Invalid operation";
+      }
+
+      printFeatures(result);
+    }
+  </script>
+
+</body>
+</html>

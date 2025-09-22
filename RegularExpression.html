@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Regular Expressions</title>
+</head>
+<body>
+	<h1>Regular Expression Methods</h1>
+	<h2>Using String search() With a String</h2>
+	<p>Search a string for "Rinta", and display the position of the match:</p>
+	<p id="one"></p>
+	<script type="text/javascript">
+		var str="Hello Rinta";
+		var n=str.search("Rinta");
+		document.getElementById("one").innerHTML= n;
+	</script>
+
+	<h2>Using String search() With a Regular Expression</h2>
+	<p>Search a string for "Rinta", and display the position of the match:</p>
+	<p id="two"></p>
+	<script type="text/javascript">
+		var st="This is Rinta here!";
+		var pos=st.search(/RINTA/i);
+		document.getElementById("two").innerHTML=pos;
+	</script>
+
+	<h2>Using String replace() With a String</h2>
+	<p>Replace "Rinta" with "Riya" in the sentence below:</p>
+	<p id="three"></p>
+	<script type="text/javascript">
+		var string="My name is Rinta";
+		var text=string.replace("Rinta","Riya");
+		document.getElementById("three").innerHTML=text;
+	</script>
+
+	<h2>Use String replace() With a Regular Expression</h2>
+	<p>Replace "Rinta" with "Riya" in the sentence below:</p>
+	<p id="four"></p>
+	<script type="text/javascript">
+		var string="My name is Rinta";
+		var text=string.replace(/RINTA/i,"Riya");
+		document.getElementById("four").innerHTML=text;
+	</script>
+
+
+	<h1>Regular Expression Modifiers</h1>
+	<h2>i Modifier</h2>
+	<p>i Modifier shows a case-insensitive search for "Rinta" in a string.</p>
+	<p id="five"></p>
+	<script type="text/javascript">
+		var name="My self Rinta";
+		var pat1=/RINTA/i;
+		var result=name.match(pat1);
+		document.getElementById("five").innerHTML=result;
+	</script>
+</body>
+</html>

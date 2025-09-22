@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta>
+  <title>MQ-2 Lottery Draw</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <style>
+    #winnerNumber {
+      color: red;
+      font-weight: bold;
+      font-size: 22px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body class="d-flex flex-column align-items-center justify-content-center" style="height: 600px;">
+
+  <h2><b>Lottery Draw</b></h2>
+  <button onclick="winner()" class="btn btn-secondary">Select Winner</button>
+  <div id="winnerNumber"></div>
+
+
+  <div class="modal" id="winnerModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Lottary Draw Winner!!!</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="modalBody">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var tickets = [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007,1008,1009,1010];
+
+    function winner() {
+      var drawWinner = tickets[Math.floor(Math.random() * tickets.length)];
+
+      
+      console.log("Winner of this Lottary Draw is :", drawWinner);
+
+      
+      document.getElementById("winnerNumber").innerText = "Lottary Draw Winner is: " + drawWinner;
+
+      
+      document.getElementById("modalBody").innerText = "Congratulations! Here is the winner ticket number: " + drawWinner;
+      var winnerModal = new bootstrap.Modal(document.getElementById("winnerModal"));
+      winnerModal.show();
+    }
+  </script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

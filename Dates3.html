@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript getFullYear()</h2>
+
+<p>The getFullYear() method returns the full year of a date:</p>
+
+<p id="yr"></p>
+
+<script>
+var dat = new Date();
+document.getElementById("yr").innerHTML = dat.getFullYear();
+</script>
+
+<hr>
+
+<h2>JavaScript getMonth()</h2>
+
+<p>The getMonth() method returns the month of a date as a number from 0 to 11.:</p>
+<p>To get the correct month, you must add 1: here this month is may and index of may is 4</p>
+
+<p id="mnth"></p>
+
+<script>
+var dat = new Date();
+document.getElementById("mnth").innerHTML = dat.getMonth();
+</script>
+<br>
+<h2>JavaScript getMonth()</h2>
+
+<p>The getMonth() method returns the month as a number:</p>
+
+<p>You can use an array to display the name of the month:</p>
+
+<p id="mnthname"></p>
+
+<script>
+var dat = new Date();
+var months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+document.getElementById("mnthname").innerHTML = months[dat.getMonth()];
+</script>
+
+<hr>
+<h2>JavaScript getDate()</h2>
+
+<p>The getDate() method returns the day of a date as a number (1-31):</p>
+
+<p id="date"></p>
+
+<script>
+var dat = new Date();
+document.getElementById("date").innerHTML = dat.getDate();
+</script>
+
+<hr>
+<h2>JavaScript getHours()</h2>
+
+<p>he getHours() method returns the hours of a date as a number (0-23):</p>
+
+<p id="hr"></p>
+
+<script>
+var dat = new Date();
+document.getElementById("hr").innerHTML = dat.getHours();
+</script>
+
+<hr>
+<h2>JavaScript getMinutes()</h2>
+
+<p>The getMinutes() method returns the minutes of a date as a number (0-59):</p>
+
+<p id="demo"></p>
+
+<script>
+var dat
+= new Date();
+document.getElementById("demo").innerHTML = dat.getMinutes();
+</script>
+
+
+</body>
+</html>

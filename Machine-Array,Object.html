@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Array,Object</title>
+</head>
+<body>
+	<script type="text/javascript">
+		let colors = [ ["1","Red"], ["2", "Green"],["3", "Blue"], ["4","Yellow"],["5","Orange"]];
+
+
+		document.write(colors, "<br>");
+		document.write(colors[0], "<br>");
+		document.write(colors[0][0], "<br>")
+		document.write(colors[0][1], "<br>")
+		document.write(colors[0][2], "<br>")
+
+	</script>
+
+<hr>
+	<script type="text/javascript">
+		let color = [ ["1","Red"], 2, ["3", "Blue"], ["4","Yellow"],5];
+
+
+		document.write(color,"<br>");
+		document.write(color[1],"<br>");
+		document.write(color[1][0],"<br>");
+		document.write(color[3][1],"<br>");
+
+	</script>
+
+
+	<script type="text/javascript">
+		let person = {
+	name:"Sreenath",
+	location:{
+		city:"Tokyo",
+		country:"Japan"
+	}
+}
+console.log(person); //this will print the person object
+console.log(person.location); //this will print the location object
+console.log(person.location.city); //this will print "Tokyo"
+console.log(person.location.country); //this will print "Japan"
+	</script>
+<hr>
+
+	<script type="text/javascript">
+	{
+  squadName: "Super hero squad",
+  homeTown: "Metro City",
+  formed: 2016,
+  secretBase: "Super tower",
+  active: true,
+  members: [
+    {
+      name: "Molecule Man",
+      age: 29,
+      secretIdentity: "Dan Jukes",
+      powers: [
+        "Radiation resistance",
+        "Turning tiny",
+        "Radiation blast"
+      ]
+    },
+    {
+      name: "Madame Uppercut",
+      age: 39,
+      secretIdentity: "Jane Wilson",
+      powers: [
+        "Million tonne punch",
+        "Damage resistance",
+        "Superhuman reflexes"
+      ]
+    },
+    {
+      name: "Eternal Flame",
+      age: 1000000,
+      secretIdentity: "Unknown",
+      powers: [
+        "Immortality",
+        "Heat Immunity",
+        "Inferno",
+        "Teleportation",
+        "Interdimensional travel"
+      ]
+    }
+  ]
+}
+
+
+document.write(squad.members[1].powers[0]);
+	</script>
+</body>
+</html>

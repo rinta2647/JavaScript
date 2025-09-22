@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>StringMethods1.js</title>
+</head>
+<body>
+	<h1>String length</h1>
+	<p id="ex1"></p>
+	<script type="text/javascript">
+		var para='A string is a data type that represents a sequence of characters';
+		document.getElementById("ex1").innerHTML=para.length;
+	</script>
+
+	<h1>Position of String</h1>
+	<h3>First Index</h3>
+	<p id="ex2"></p>
+	<script type="text/javascript">
+		var text='A string is a data type that represents a sequence of characters';
+		// var position=text.indexOf("sequence");
+		// document.getElementById("ex2").innerHTML=position;
+		document.getElementById("ex2").innerHTML=text.indexOf("data");
+	</script>
+
+	<h3>Last Index</h3>
+	<p id="ex3"></p>
+	<script type="text/javascript">
+		var text='A string is a data type that represents a sequence of characters sequence data';
+		// var position=text.lastIndexOf("sequence");
+		// document.getElementById("ex3").innerHTML=position;
+		document.getElementById("ex3").innerHTML=text.lastIndexOf("data");
+	</script>
+
+	<h3>No substring</h3>
+	<p id="ex4"></p>
+	<script type="text/javascript">
+		var ta='A string is a data type that represents a sequence of characters ';
+		var pos=ta.indexOf("hello");
+		document.getElementById("ex4").innerHTML=pos;
+		// document.getElemtById("ex4").innerHTML=ta.indexOf("hello");
+	</script>
+
+	<h3>Second Parameter</h3>
+	<p id="ex5"></p>
+
+	<script>
+	var position = " Mashupstack locate where 'Mashupstack' occurs!";
+	var pos = position.indexOf("Mashupstack" , 17);
+	document.getElementById("ex5").innerHTML = pos;
+	</script>
+
+
+</body>
+</html>

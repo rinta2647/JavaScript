@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Math-Random.js</title>
+</head>
+<body>
+	<script type="text/javascript">
+		
+function getRandomInt(max) {
+  return Math.floor(Math.random() * Math.floor(max));
+}
+
+console.log(getRandomInt(3));
+// expected output: 0, 1 or 2
+
+console.log(getRandomInt(2));
+// expected output: 0,1
+
+console.log(Math.random());
+// expected output: a number between 0 and 1
+	</script>
+
+
+	<h2>JavaScript Math.random()</h2>
+
+<p>Math.random() returns a random number between 0 (included) and 1 (excluded):</p>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = Math.random();
+</script>
+
+<hr>
+<h2>JavaScript Math</h2>
+
+<p>Math.floor(Math.random() * 100) returns a random integer between 0 and 99 (both 
+included): <b>100  is excluded here</b></p>
+
+<p id="demo1"></p>
+
+<script>
+document.getElementById("demo1").innerHTML =
+Math.floor(Math.random() * 100); 
+</script>
+
+<hr>
+<h2>JavaScript Math</h2>
+
+<p>Math.floor(Math.random() * 10) + 1) returns a random integer between 1 and 10 
+(both included): <b>10 also included , expecting 1 2 3 4 5 6 7 8 9 10</b></p>
+
+<p id="demo2"></p>
+
+<script>
+document.getElementById("demo2").innerHTML =
+Math.floor(Math.random() * 10) + 1;
+</script>
+<hr>
+
+<h2>JavaScript Math</h2>
+
+<p>Math.floor(Math.random() * 100) + 1) returns a random integer between 1 and 
+100 (both included):</p>
+
+<p id="demo3"></p>
+
+<script>
+document.getElementById("demo3").innerHTML =
+Math.floor(Math.random() * 100) + 1;
+</script>
+
+<hr>
+
+<h2>JavaScript Math.random()</h2>
+
+<p>Every time you click the button, getRndInteger(min, max) returns a random number between 0 
+and 9 (both included):</p>
+
+<button onclick="document.getElementById('demo4').innerHTML = getRndInteger(0,10)">Click Me</button>
+
+<p id="demo4"></p>
+
+<script>
+function getRndInteger(min, max) {
+  return Math.floor(Math.random() * (max - min)) + min;
+}
+</script>
+
+<hr>
+
+<h2>JavaScript Math.random()</h2>
+
+<p>Every time you click the button, getRndInteger(min, max) returns a random number 
+between 1 and 10 (both included):</p>
+
+<button onclick="document.getElementById('demo5').innerHTML = getRndInteger(1,3)">Click Me</button>
+
+<p id="demo5"></p>
+
+<script>
+function getRndInteger(min, max) {
+  return Math.floor(Math.random() * (max - min + 1) ) + min;
+}
+</script>
+
+<hr>
+<h2>JavaScript Random</h2>
+
+<p id="demo6"></p>
+
+<script>
+function getRandom() {
+  return Math.random();
+}
+x = getRandom(1, 10);
+
+document.getElementById("demo6").innerHTML = x;
+</script>
+
+
+</body>
+</html>
+

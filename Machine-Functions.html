@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>M-Functions-js</title>
+</head>
+<body>
+	<script type="text/javascript">
+		function addNumbers(){
+	let a = 3;
+	let b = 4;
+	let sum = a + b;
+	console.log(sum);
+}
+addNumbers();  //this will call the function
+
+
+function addN(num1, num2){
+	let a = num1;
+	let b = num2;
+	let sum = a + b;
+	console.log(sum);
+}
+addN(10,3);  //this will call the function and pass parameters
+
+
+
+
+function add(num1, num2){
+	let a = num1;
+	let b = num2;
+	let S= a + b;
+	return S;
+}
+function printNumber(result){
+	console.log(result);
+}
+result = add(3,4);  //this will call the function save sum=S to the result variable
+printNumber(result);  //this will call the function and pass result variable as parameter
+	</script>
+
+
+
+</body>
+</html>
+

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Objects-js</title>
+</head>
+<body>
+	<script type="text/javascript">
+		var personalInfo={
+	Name: 'Rinta',
+	Age:22,
+	Place:'Krishnankotta',
+	Details: function() {
+	document.write("This is " +personalInfo.Name+  " , Her age is "+personalInfo.Age+ " and " +personalInfo.Place+ " is her Native place." )
+		}
+}
+
+personalInfo.Details();
+
+
+
+let number = '54';
+let result = parseInt(number);
+
+console.log(result)
+console.log(typeof(result))	
+
+
+var n ='54';
+var r= parseFloat(n);
+document.write(r)
+document.write(typeof(r))
+
+
+
+let School={
+
+};
+
+School.Principal='Chacko';
+School.place='Krishnankotta';
+School.Name=function() {
+	document.write('The name of the Principal is '+School.Principal+ " The Place of school is "+School.place)
+}
+School.Name();
+
+let Home={
+
+};
+
+Home.father='Chacko';
+Home.place='Krishnankotta';
+Home.Name=function() {
+	document.write('The name of the Father is '+this.father+ " The Place of the house is "+this.place)
+}
+Home.Name();
+
+</script>	
+</body>
+</html>

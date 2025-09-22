@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+<h2>JavaScript Numbers</h2>
+<p>Numbers can be written with or without decimals:</p>
+<p id="demo"></p>
+<p id="demo1"></p>
+<p id="demo2"></p>
+<p id="demo3"></p>
+<script>
+var x = 3.14;
+var y = 3;
+var z="3";
+document.getElementById("demo").innerHTML = x + "<br>" + y +"<br>" +z;;
+document.getElementById("demo1").innerHTML = "The type of x is " + typeof(x);
+document.getElementById("demo2").innerHTML = "The type of y is " + typeof(y);
+document.getElementById("demo3").innerHTML = "The type of z is " + typeof(z);
+</script>
+
+
+
+<hr>
+<h2>Adding numbers and string</h2>
+<p>If you add two numbers, the result will be a number:</p>
+
+<p id="n1"></p>
+<p id="n2"></p>
+<script type="text/javascript">
+	var x=5;
+	var y=10;
+	var z=x+y;
+	document.getElementById("n1").innerHTML=z;
+	document.getElementById("n2").innerHTML= "The type of result z is "+ typeof(z);
+</script>
+
+<br>
+<p>If you add a number and a numeric string, the result will be a concatenated string:</p>
+
+<p id="n3"></p>
+<p id="n4"></p>
+<script type="text/javascript">
+	var x="5";
+	var y="10";
+	var z=x+y;
+	document.getElementById("n3").innerHTML=z;
+	document.getElementById("n4").innerHTML= "The type of result z is "+ typeof(z);
+</script>
+
+<br>
+<p>If you add a number and a numeric string, the result will be a concatenated string:</p>
+<p id="n5"></p>
+<p id="n6"></p>
+<script type="text/javascript">
+	var x=5;
+	var y="10";
+	var z=x+y;
+	document.getElementById("n5").innerHTML=z;
+	document.getElementById("n6").innerHTML= "The type of result z is "+ typeof(z);
+</script>
+
+<br>
+<p>If you add a numeric string and a number, the result will be a concatenated string:</p>
+<p id="n7"></p>
+<p id="n8"></p>
+<script type="text/javascript">
+	var x="5";
+	var y=10;
+	var z=x+y;
+	document.getElementById("n7").innerHTML=z;
+	document.getElementById("n8").innerHTML= "The type of result z is "+ typeof(z);
+</script>
+
+<br>
+<p>A common mistake is to expect this result to be 51015: but its answer will be(5+10=15) 1515</p>
+<p id="n9"></p>
+<p id="n10"></p>
+<script type="text/javascript">
+	var x=5;
+	var y=10;
+	var z="15";
+	var a= x+y+z;
+	document.getElementById("n9").innerHTML=a;
+	document.getElementById("n10").innerHTML= "The type of result a is "+ typeof(a);
+</script>
+<br><br>
+<h1>Number Properties</h1>
+<p>JavaScript will try to convert strings to numbers when dividing:</p>
+
+<p id="numstrindiv"></p>
+<p id="numstrindiv2"></p>
+
+<script>
+var x = "50";
+var y = "5";
+var z = x / y;   
+document.getElementById("numstrindiv").innerHTML = z;
+document.getElementById("numstrindiv2").innerHTML ="The type of z is " + typeof(z);
+</script>
+<br>
+<p>JavaScript will try to convert strings to numbers when multiplying:</p>
+
+<p id="numstrinmul"></p>
+<p id="numstrinmul2"></p>
+
+<script>
+var x = "10";
+var y = "5";
+var z = x * y;   
+document.getElementById("numstrinmul").innerHTML = z;
+document.getElementById("numstrinmul2").innerHTML ="The type of z is " + typeof(z);
+</script>
+
+<br>
+<p>JavaScript will try to convert strings to numbers when substracting:</p>
+
+<p id="numstrinsub"></p>
+<p id="numstrinsub2"></p>
+
+<script>
+var x = "10";
+var y = "5";
+var z = x - y;   
+document.getElementById("numstrinsub").innerHTML = z;
+document.getElementById("numstrinsub2").innerHTML ="The type of z is " + typeof(z);
+</script>
+
+<h1>NAN- Not a Number</h1>
+<p>A number divided by a non-numeric string becomes NaN (Not a Number):</p>
+
+<p id="nan"></p>
+
+<script>
+document.getElementById("nan").innerHTML = 50 / "five";
+</script>
+
+<p>A number divided by a numeric string becomes a number:</p>
+
+<p id="nan1"></p>
+
+<script>
+document.getElementById("nan1").innerHTML = 50 / "5";
+</script>
+
+
+
+
+</body>
+</html>
