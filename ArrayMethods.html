@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>ArrayMethods</title>
+</head>
+<body>
+	<h1>toString()</h1>
+	<p>toString() method change the type of Array(object) to string</p>
+	<script type="text/javascript">
+		var names=["Abhishek","Akshai","Alby"];
+		document.write(typeof(names),"<br>");
+		var x=names.toString();
+		document.write(typeof(x),"<br>");
+		document.write(x)
+		
+	</script>
+
+	<h1>join()</h1>
+	<p>join() method can provide anything like , * # inbetween each array elements and can change the type of Array(object) to string</p>
+	<script type="text/javascript">
+		var names=["Abhishek","Akshai","Alby"];
+	document.write(names.join("*"),"<br>")
+		document.write(typeof(names.join("*")),"<br>");
+		document.write(typeof(names.join()));
+
+	</script>
+
+
+	<h1>pop()</h1>
+	<p>pop() will remove/ delete the last element of the array</p>
+	<script type="text/javascript">
+		var names=["Abhishek","Akshai","Alby"];
+	names.pop();
+	document.write(names);
+	</script>
+
+
+	<h1>push()</h1>
+	<p>push() will add an element to the array, specifically to the last position</p>
+	<script type="text/javascript">
+		var students=["Abhishek","Akshai","Alby"];
+	students.push("Bettina");
+	document.write(students.push("Bettina"));
+	document.write(students);
+	
+	</script>
+
+	<h1>shift()</h1>
+	<p>shift() will remove/delete an element from the first position of the array</p>
+	<script type="text/javascript">
+		var students=["Abhishek","Akshai","Alby","Bettina"];
+	students.shift();
+	document.write(students);
+	</script>
+
+	<h1>unshift()</h1>
+	<p>unshift() will add an element to the first position of the array</p>
+	<script type="text/javascript">
+		var students=["Akshai","Alby","Bettina"];
+	students.unshift("Abhishek");
+	document.write(students);
+	</script>
+
+	<script type="text/javascript">
+		var students=["Akshai","Alby","Bettina"];
+	students.unshift("Abhishek");
+	document.write(students.unshift("Abhishek"));
+	</script>
+
+	<h2>change an array element</h2>
+	<p>We can change or add elements by using its index- also with the <b>lenth property</b></p>
+	<p id="demo"></p>
+	<p id="demo1"></p>
+
+	<script type="text/javascript">
+		var students=["Abhishek","Akshai","Alby","Bettina"];
+document.getElementById("demo").innerHTML = students;
+
+students[students.length] = "Dharshini";
+document.getElementById("demo1").innerHTML = students;
+	</script>
+
+<h1>delete</h1>
+<p>delete will help to delete an element from the array list. it use along with the required index value. </p>
+
+
+
+
+
+</body>
+</html>
